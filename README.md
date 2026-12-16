@@ -52,10 +52,21 @@ python test.py --data_root <PATH_TO_DATA> --model_file <PATH_TO_MODEL>
 
 ---
 
-## 🚀 Coming Soon
+## Citation
 
-- [ ] Release the **360-AGD** dataset.
-- [ ] Release **PanoAffordanceNet** model architecture and training code.
+If you find this work useful, please cite:
+
+```bibtex
+@inproceedings{zhu2026panoaffordancenet,
+  title={PanoAffordanceNet: Towards Holistic Affordance Grounding in 360{\deg} Indoor Environments},
+  author={Zhu, Guoliang and Jia, Wanjun and Shao, Caoyang and Zhang, Yuheng and Li, Zhiyong and Yang, Kailun},
+  booktitle={2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  pages={12749--12756},
+  year={2026},
+  doi={10.1109/iros61738.2026.11777530}
+}
+```
+
 ---
 
 ## Acknowledgements
