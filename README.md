@@ -32,9 +32,8 @@
 
 We run in the following environment:
 
-- A NVIDIA GeForce RTX 3090
-- python(3.12.4)
-- torch(2.3.1)
+- python(3.12)
+- torch(2.3)
 - CUDA(11.8)
 
 ```bash
@@ -54,7 +53,6 @@ python test.py --data_root <PATH_TO_DATA> --model_file <PATH_TO_MODEL>
 
 ## Citation
 
-If you find this work useful, please cite:
 
 ```bibtex
 @article{zhu2026panoaffordancenet,
