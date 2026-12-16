@@ -60,7 +60,7 @@ python test.py --data_root <PATH_TO_DATA> --model_file <PATH_TO_MODEL>
 
 ## Acknowledgements
 
-We would like to express our solemn gratitude to the following for their excellent work for providing us with valuable inspiration or contributions: [LOCATE](https://github.com/Reagan1311/LOCATE), [CLIP](https://github.com/openai/CLIP), [DINO V2](https://github.com/facebookresearch/dinov2), [WSMA](https://github.com/xulingjing88/WSMA).
+We would like to express our solemn gratitude to the following for their excellent work for providing us with valuable inspiration or contributions: [CLIP](https://github.com/openai/CLIP), [DINOv2](https://github.com/facebookresearch/dinov2), [OOAL](https://github.com/Reagan1311/OOAL).
 
 ## ✉️ Contact
 
