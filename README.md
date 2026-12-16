@@ -28,6 +28,25 @@
 
 ---
 
+## Usage
+
+### 1. Requirements
+
+Code is tested under Pytorch 1.12.1, python 3.7, and CUDA 11.3
+
+```bash
+pip install -r requirements.txt
+```
+
+Run following commands to start training or testing:
+
+```bash
+python train.py
+python test.py --model_file <PATH_TO_MODEL>
+```
+
+---
+
 ## 🚀 Coming Soon
 
 - [ ] Release the **360-AGD** dataset.
