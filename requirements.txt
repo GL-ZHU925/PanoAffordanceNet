@@ -1,0 +1,11 @@
+ftfy
+matplotlib
+numpy
+opencv-python
+peft
+pillow
+regex
+tensorboard
+torch
+torchvision
+tqdm
